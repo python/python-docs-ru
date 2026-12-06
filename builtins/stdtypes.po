@@ -7,15 +7,16 @@
 # python-doc bot, 2026
 # Rafael Fontenelle <rffontenelle@gmail.com>, 2026
 # Dmitry Luschan, 2026
+# Sergey Alekseev, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Python 3.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 08:27+0000\n"
+"POT-Creation-Date: 2026-12-05 21:38+0000\n"
 "PO-Revision-Date: 2026-09-13 17:09+0000\n"
-"Last-Translator: Dmitry Luschan, 2026\n"
+"Last-Translator: Sergey Alekseev, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/python-doc/teams/5390/"
 "ru/)\n"
 "MIME-Version: 1.0\n"
@@ -2950,6 +2951,22 @@ msgid ""
 msgstr ""
 
 msgid ""
+">>> 'banana'.islower()\n"
+"True\n"
+">>> 'BANANA'.islower()\n"
+"False\n"
+">>> 'baNana'.islower()\n"
+"False\n"
+">>> ' '.islower()\n"
+"False\n"
+">>> ''.islower()\n"
+"False"
+msgstr ""
+
+msgid "See also :meth:`isupper` and :meth:`lower`."
+msgstr ""
+
+msgid ""
 "Return ``True`` if all characters in the string are numeric characters, and "
 "there is at least one character, ``False`` otherwise. Numeric characters "
 "include digit characters, and all characters that have the Unicode numeric "
@@ -3057,7 +3074,12 @@ msgid ""
 ">>> 'baNana'.isupper()\n"
 "False\n"
 ">>> ' '.isupper()\n"
+"False\n"
+">>> ''.isupper()\n"
 "False"
+msgstr ""
+
+msgid "See also :meth:`islower` and :meth:`upper`."
 msgstr ""
 
 msgid ""
@@ -3124,9 +3146,6 @@ msgid ""
 "The lowercasing algorithm used is `described in section 3.13.2 'Default Case "
 "Conversion' of the Unicode Standard <https://www.unicode.org/versions/"
 "Unicode17.0.0/core-spec/chapter-3/#G34078>`__."
-msgstr ""
-
-msgid "See also :meth:`islower` and :meth:`upper`."
 msgstr ""
 
 msgid ""
@@ -3717,9 +3736,6 @@ msgid ""
 "The uppercasing algorithm used is `described in section 3.13.2 'Default Case "
 "Conversion' of the Unicode Standard <https://www.unicode.org/versions/"
 "Unicode17.0.0/core-spec/chapter-3/#G34078>`__."
-msgstr ""
-
-msgid "See also :meth:`isupper` and :meth:`lower`."
 msgstr ""
 
 msgid ""
