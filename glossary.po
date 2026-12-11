@@ -6,15 +6,16 @@
 # Translators:
 # python-doc bot, 2025
 # Dmitry Luschan, 2026
+# Sergey Alekseev, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Python 3.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 21:30+0000\n"
+"POT-Creation-Date: 2026-12-10 04:46+0000\n"
 "PO-Revision-Date: 2025-09-16 00:00+0000\n"
-"Last-Translator: Dmitry Luschan, 2026\n"
+"Last-Translator: Sergey Alekseev, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/python-doc/teams/5390/"
 "ru/)\n"
 "MIME-Version: 1.0\n"
@@ -830,6 +831,23 @@ msgstr ""
 "может быть определена с помощью инструкции :keyword:`async def` и может "
 "содержать выражения :keyword:`await`, а также инструкции :keyword:`async "
 "for` и :keyword:`async with`. Представлены в :pep:`492`."
+
+msgid "CPU-bound"
+msgstr ""
+
+msgid ""
+"Describes a task that spends most of its time computing, which keeps a CPU "
+"core busy. Running multiple such tasks :term:`concurrently <concurrency>` on "
+"one core does not finish the work sooner, because they take turns using that "
+"core, but running them in :term:`parallel <parallelism>` on several cores "
+"can. For example, suppose a Python loop takes one second to sum the squares "
+"of the integers in a list. Three such calculations take about three seconds "
+"on one core, but can take as little as one second if each loop runs in "
+"parallel on its own core. With the :term:`global interpreter lock` enabled, "
+"only one thread per interpreter runs Python bytecode at a time, so threads "
+"in the same interpreter do not speed up CPU-bound Python code.  See "
+"also :term:`I/O-bound`."
+msgstr ""
 
 msgid "CPython"
 msgstr "CPython"
@@ -1713,6 +1731,19 @@ msgstr ""
 "том случае, если их элементы хешируемы. Объекты, являющиеся экземплярами "
 "пользовательских классов, по умолчанию хешируемы. Все они неравны друг другу "
 "(кроме самих себя), а их хеш-значение получается из их :func:`id`."
+
+msgid "I/O-bound"
+msgstr ""
+
+msgid ""
+"Describes a task that spends most of its time waiting for input or output, "
+"such as a network response or a disk read, and little of it using the CPU.  "
+"While one I/O-bound task waits, the program can work on another, so running "
+"such tasks :term:`concurrently <concurrency>` lets their waits overlap, even "
+"on a single CPU core.  For example, three downloads that each take one "
+"second can finish in about one second when run concurrently, instead of "
+"three.  See also :term:`CPU-bound`."
+msgstr ""
 
 msgid "IDLE"
 msgstr "IDLE"
