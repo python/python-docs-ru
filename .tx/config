@@ -1153,15 +1153,6 @@ resource_name          = glossary_
 replace_edited_strings = false
 keep_translations      = false
 
-[o:python-doc:p:python-newest:r:howto--a-conceptual-overview-of-asyncio]
-file_filter            = howto/a-conceptual-overview-of-asyncio.po
-source_file            = gettext/howto/a-conceptual-overview-of-asyncio.pot
-type                   = PO
-minimum_perc           = 0
-resource_name          = howto--a-conceptual-overview-of-asyncio
-replace_edited_strings = false
-keep_translations      = false
-
 [o:python-doc:p:python-newest:r:howto--abi3t-migration]
 file_filter            = howto/abi3t-migration.po
 source_file            = gettext/howto/abi3t-migration.pot
@@ -1195,6 +1186,15 @@ source_file            = gettext/howto/argparse-optparse.pot
 type                   = PO
 minimum_perc           = 0
 resource_name          = howto--argparse-optparse
+replace_edited_strings = false
+keep_translations      = false
+
+[o:python-doc:p:python-newest:r:howto--asyncio]
+file_filter            = howto/asyncio.po
+source_file            = gettext/howto/asyncio.pot
+type                   = PO
+minimum_perc           = 0
+resource_name          = howto--asyncio
 replace_edited_strings = false
 keep_translations      = false
 
